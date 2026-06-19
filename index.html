@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>BoutiqueAI — Virtual Try-On for Boutiques</title>
+    <meta name="description" content="AI-powered virtual try-on for Indian boutique, textile and jewellery stores." />
+    <link rel="icon" type="image/png" href="/boutiqueailogo.png" />
+    <link rel="apple-touch-icon" href="/boutiqueailogo.png" />
+    <script>
+      // Instant theme bootstrap — prevents flash
+      (function(){
+        var d = localStorage.getItem('ba_theme') === 'dark';
+        if (d) document.documentElement.setAttribute('data-theme','dark');
+        document.documentElement.style.background = d ? '#07080D' : '#F2F3F9';
+      })();
+    </script>
+    <!-- Razorpay -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
